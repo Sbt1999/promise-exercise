@@ -1,0 +1,29 @@
+/*
+    1. Print out "Program started" at the start of your code
+    2. Create a Promise that resolves after 3 seconds
+    3. Log out the promise while it's pending
+    4. Print out "Program in progress..." as well
+    5. Print out "Program complete" when the promise completes after 3 seconds
+
+    HINT: Use setTimeout for the delay
+*/
+
+
+function problem0(){
+    console.log("Program started");
+
+    const mypromise =  new Promise((resolve, reject) =>{
+        setTimeout(() =>{
+            resolve("program Complete");
+        },3000);
+    })
+    console.log(mypromise);
+
+    console.log("Program in progress");
+
+    return mypromise;
+}
+
+problem0()
+    .then(result => console.log(result))
+    .catch(err => console.error(err));
